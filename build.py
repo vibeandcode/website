@@ -29,7 +29,7 @@ def content(name):
 
 
 ORG_LD = ('    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization",'
-          '"name":"vibe&code","url":"https://vibeandcode.com","email":"vibeandcode@gmail.com",'
+          '"name":"vibe&code","url":"https://vibeandcode.app","email":"vibeandcode@gmail.com",'
           '"description":"An independent studio making calm, private apps for iPhone and Android."}</script>')
 
 # Home

@@ -5,7 +5,7 @@ the header, footer and behaviours stay identical across pages without a build
 step. Run `python3 build.py` after editing a page module or this file.
 """
 
-SITE = "https://vibeandcode.com"
+SITE = "https://vibeandcode.app"
 EMAIL = "vibeandcode@gmail.com"
 YEAR = 2026
 
